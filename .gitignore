@@ -1,0 +1,5 @@
+out/
+data/*.csv
+.vercel
+.env*
+node_modules/

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect width="600" height="340" fill="#dff4ff"/><rect y="270" width="600" height="70" fill="#bfe9e2"/>
+<rect x="90" y="110" width="420" height="120" rx="18" fill="#12b5a5"/>
+<rect x="80" y="90" width="440" height="22" rx="10" fill="#ffd166"/>
+<rect x="110" y="125" width="70" height="55" rx="8" fill="#e6faf7"/><rect x="195" y="125" width="70" height="55" rx="8" fill="#e6faf7"/>
+<rect x="280" y="125" width="70" height="55" rx="8" fill="#e6faf7"/><rect x="365" y="125" width="70" height="55" rx="8" fill="#e6faf7"/>
+<text x="300" y="215" font-family="Segoe UI,Arial" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">IARE SHUTTLE</text>
+<circle cx="170" cy="240" r="28" fill="#1e3a4c"/><circle cx="430" cy="240" r="28" fill="#1e3a4c"/>
+<circle cx="170" cy="240" r="12" fill="#fff"/><circle cx="430" cy="240" r="12" fill="#fff"/>
+</svg>

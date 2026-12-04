@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IARE Campus Shuttle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="brand">🚌 IARE <span>Campus Shuttle</span></div>
+  <nav><a href="#book">Book</a><a href="#routes">Routes</a><a href="#history">History</a><a href="#team">Team</a></nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="pill">IARE · Dundigal, Hyderabad</p>
+    <h1>Your seat on the campus shuttle, <em>sorted in seconds.</em></h1>
+    <p>Two electric shuttles loop the campus from 9:30 AM to 3:50 PM. Every stop is served at least once every 30 minutes.</p>
+    <a class="btn" href="#book">Book a seat</a>
+  </div>
+  <div class="hero-img">
+    <img src="images/shuttle.svg" alt="IARE 6-seater electric shuttle"
+         onerror="this.onerror=null;this.src='images/shuttle.svg'">
+    <span class="tag">6-seater electric shuttle</span>
+  </div>
+</section>
+
+<section class="facts">
+  <div><b>2</b> shuttles</div><div><b>6</b> seats each</div>
+  <div><b>30 min</b> max wait</div><div><b>9:30–3:50</b> daily service</div>
+</section>
+
+<main>
+<section id="book" class="card">
+  <h2>1 · Choose your ride</h2>
+  <div class="filters">
+    <label>Date <input type="date" id="date"></label>
+    <label>Route
+      <select id="routeSel"><option value="all">Both routes</option>
+        <option value="IARE-EV-1">Route A · Shuttle 1 (clockwise)</option>
+        <option value="IARE-EV-2">Route B · Shuttle 2 (anticlockwise)</option></select></label>
+    <label>Departure time <select id="timeSel"><option value="all">All times</option></select></label>
+  </div>
+  <div id="trips" class="trips"></div>
+</section>
+
+<div class="two">
+  <section class="card" id="formCard">
+    <h2>2 · Your details</h2>
+    <form id="bookForm" onsubmit="return false">
+      <p id="selected" class="muted">Select a trip above.</p>
+      <div class="row">
+        <label>Full name <input id="name" maxlength="40" placeholder="e.g. Rishi"></label>
+        <label>Roll no. / Staff ID <input id="pid" maxlength="15" placeholder="e.g. 23951A0501"></label>
+      </div>
+      <div class="row">
+        <label>I am a <select id="type"><option>Student</option><option>Staff</option></select></label>
+        <label>Boarding stop <select id="board"></select></label>
+        <label>Drop-off stop <select id="drop"></select></label>
+      </div>
+      <button class="btn" id="bookBtn">Confirm booking</button>
+      <p id="msg" class="msg"></p>
+    </form>
+  </section>
+
+  <section class="card summary" id="summary">
+    <h2>Booking summary</h2>
+    <div id="summaryBody" class="muted">Your confirmation will appear here. Save your Booking ID to cancel later.</div>
+    <hr>
+    <h3>Cancel a booking</h3>
+    <div class="row">
+      <input id="cId" placeholder="Booking ID (IARE1001)">
+      <input id="cPid" placeholder="Your roll no. / ID">
+    </div>
+    <button class="btn ghost" id="cancelBtn">Cancel booking</button>
+    <p id="cMsg" class="msg"></p>
+  </section>
+</div>
+
+<section id="routes" class="card">
+  <h2>Routes &amp; stop timings</h2>
+  <p class="muted">Both shuttles complete a 20-minute loop. Shuttle 2 starts 15 minutes after Shuttle 1, so some shuttle passes each stop about every 15 minutes.</p>
+  <div id="routeTables" class="two"></div>
+</section>
+
+<section id="history" class="card">
+  <h2>Booking history</h2>
+  <div class="row">
+    <input id="hId" placeholder="Enter your roll no. / ID to see your own history (blank = recent activity)">
+    <button class="btn ghost" id="hBtn">Show</button>
+  </div>
+  <div class="scroll"><table id="hTable"></table></div>
+</section>
+
+<section id="team" class="card">
+  <h2>Meet the team · IARE</h2>
+  <div class="team">
+    <div class="member"><div class="av">SK</div><h3>Sreesanth Kotaru</h3><p>Founder</p></div>
+    <div class="member"><div class="av b">AI</div><h3>Anirudh Inguva</h3><p>Technical Partner</p></div>
+    <div class="member"><div class="av c">R</div><h3>Rishi</h3><p>Team Member</p></div>
+  </div>
+</section>
+</main>
+<footer>© IARE Campus Shuttle · Powered by Supabase · Built by Team IARE</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
